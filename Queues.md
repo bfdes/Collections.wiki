@@ -8,5 +8,7 @@ FIFO complement of lists. Support two key operations:
 | `CircularBuffer`| Constant time operations           | None                                          |
 | `ResizingBuffer`| Constant amortised time operations | `Queue`                                       |
 
-The elements of a `Queue` are represented as a chain of node references, with the `Queue` itself containing references to its head and tail. `CircularBuffer` also has references to a head and tail, but its contents are held within a fixed-size array that can 'wrap over itself.' `Resizing Buffer` is like a `Circular Buffer` that can resize itself to prevent overflow.
+The elements of a `Queue` are represented as a chain of node references, with the `Queue` itself containing references to its head and tail. Its list implementation analogue is the `LinkedList`.
+
+`CircularBuffer` also has references to a head and tail, but its contents are held within a fixed-size array that can 'wrap over itself.' `ResizingBuffer` is like a `CircularBuffer` that can resize itself to prevent overflow.
 
