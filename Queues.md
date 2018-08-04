@@ -2,7 +2,7 @@ FIFO complement of lists. Support two key operations:
 - `Enqueue` - Place an item onto the end of the queue
 - `Dequeue` - Remove an item from the front of the queue
 
-n.b. `Push` and `Pop` are aliases for these operations
+n.b. `Push` and `Pop` are aliases for these operations.
 
 | Implementation  | Performance                        | Std. lib equivalent                           |
 | --------------- | ---------------------------------- | --------------------------------------------- |
