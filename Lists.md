@@ -4,7 +4,8 @@ Strongly typed ordered collections of items that as a minimum support two operat
 
 | Implementation | Performance                        | Std. lib equivalent                           |
 | -------------- | ---------------------------------- | --------------------------------------------- |
-| `LinkedList`   | Constant time operations           | `LinkedList` (actually a doubly linked list)  |
+| `LinkedList`   | Constant time operations           | `LinkedList`                                  |
+|                |                                    | (actually a doubly linked list)               |
 | `ArrayList`    | Constant amortised time operations | `List`                                        |
 
 The elements of an `ArrayList` are held within a backing array whereas the elements of a `LinkedList` are represented as a chain of nodes that reference each other. An `ArrayList` cannot offer guaranteed performance or memory utilisation for a given operation because the backing array may need to be resized.
