@@ -1,6 +1,7 @@
 Trees comprise of a series of linked nodes that form a hierarchy.
 
 In the `ITree` interface nodes constitute key-value pairs.
+
 Keys support a total-ordering, enabling a rich API:
 
 - `Get`, `Put`, `Delete` - Fetch, place and delete key-value pairs from the tree respectively
