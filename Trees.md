@@ -17,9 +17,10 @@ In addition, the keys and values of a tree can be iterated over with `Keys` and 
 
 A `BinarySearchTree` is a binary tree in symmetric order.
 
-To be performant binary search trees require the client to enter keys in random order. This is rarely possible in practice so it is advised to use the `RedBlackTree` instead.
+To be performant binary search trees require the client to enter keys in random order.
+This is rarely possible in practice so it is advised to use the `RedBlackTree` instead.
 
-The `RedBlackTree` offers a way of representing a 2-3 tree -- an extension a of binary search tree which maintains perfect balance as well as symmetric order. 
+The `RedBlackTree` offers a way of representing a 2-3 tree -- an extension a of binary search tree which allows nodes to support two keys and three children. 2-3 trees maintain perfect balance as well as symmetric order. 
 
 One other data structure that could be explored is the `BTree`. 
 
