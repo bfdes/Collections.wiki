@@ -12,3 +12,5 @@ Two implementations are provided:
 | `QuickUnion`               | Logarithmic | Logarithmic |
 
 `QuickFind` should only be used when the number of reads will far outweigh the number of writes.
+
+Both implementations occupy as much space as there are nodes (n.b. the problem size must be specified ahead of time).
