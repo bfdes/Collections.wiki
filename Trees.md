@@ -5,7 +5,7 @@ In the `ITree` interface nodes constitute key-value pairs.
 Keys support a total-ordering, enabling a rich API:
 
 - `Get`, `Put`, `Delete` - Fetch, place and delete key-value pairs from the tree respectively
-- `Pairs` and `Values` - iterate through the key-value pairs of the tree inorder
+- `Pairs` - iterate through the key-value pairs of the tree inorder
 - `Min`, `Max`- return the extreme keys from the tree
 - `Ceiling` and `Floor` operations
 
