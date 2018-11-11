@@ -8,4 +8,4 @@ Queries:
 - `RangeSearch` - returns all the points in the tree within the search area
 - `NearestNeighbour` - returns the point in the tree closest to the argument
 
-If all the points to be in the tree are known ahead of time `KdTree` can be used to generate a fairly balanced tree.
+If all the points to be in the tree are known in advance `KdTree` can be used to generate a balanced tree.
