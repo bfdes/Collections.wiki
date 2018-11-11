@@ -1,4 +1,6 @@
-Max-oriented priority queues have a similar API to ordinary queues. They support two key operations:
+Max-oriented priority queues have a similar API to ordinary queues.
+
+They support two key operations:
 
 - `Push` - pushes an item onto the priority queue,
 - `Pop` -  removes and returns the _largest_ item in the priority queue.
