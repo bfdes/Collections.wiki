@@ -13,13 +13,12 @@ Two implementations are available:
 | `HashMap`         | Constant (amortized)               | `Dictionary`        |
 | `TreeMap`         | Logarithmic                        | `SortedDictionary`  |
 
-`HashMap` indexes keys into an array by their hash value, in that sense it forms an associative array abstraction.
+A `HashMap` forms an associative array abstraction by indexing keys into an array by their hash value. 
+Hash collisions are dealt with by storing keys with the same hash in a linked list.  The backing array is periodically resized to maintain constant time access to pairs.
 
-Hash collisions are dealt with by **separate chaining**. The backing array is resized to maintain rapid access to pairs.
+The `TreeMap` wraps over a `RedBlackTree`, limiting the API to that of `IMap`. If you wish to use a richer API use an `ITree` instead.
 
-`TreeMap` wraps over a `RedBlackTree` and limits the API to that of `IMap`.
-
-Unlike `HashMap` the performance profile is consistent, but keys must be totally ordered.
+Compared to a `HashMap` the performance profile of a `TreeMap` is consistent, but keys must be totally ordered.
 
 
 
