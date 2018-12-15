@@ -1,7 +1,7 @@
 The `ISet` interface defines a mathematical set abstraction.
 Supported operations:
-* `Contains`, `IsEmpty`
-* `Add`, `Remove`
+* `Contains`, `IsEmpty`, `Size`
+* `Add` or `Remove` keys
 
 Two implementations are available:
 
@@ -12,4 +12,4 @@ Two implementations are available:
 
 The underlying implementations are modified `HashMap` and `RedBlackTree` structures, so performance and memory usage of typical operations are comparable.
 
-In future `Union` and `Intersection` operations will be implemented to closely mirror mathematical usage.
+In future `Union` and `Intersection` operations will be implemented.
