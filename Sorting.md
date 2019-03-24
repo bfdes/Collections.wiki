@@ -1,4 +1,4 @@
-Available as extension methods on the generic Array type. 
+Generic sorting algorithms.
 
 | Algorithm     | Performance               | Comments                                                              |
 | ------------- | ------------------------- | --------------------------------------------------------------------- |
@@ -6,3 +6,4 @@ Available as extension methods on the generic Array type.
 | MergeSort     | linearithmic              | Bottom-up sort implementation; stable; uses O(n) extra memory         |
 | QuickSort     | linearithmic (amortised)  | In-place implementation with three-way partitioning; unstable         |
 | HeapSort      | linearithmic              | In-place algorithm, but unstable and makes poor use of cache memory   |
+
