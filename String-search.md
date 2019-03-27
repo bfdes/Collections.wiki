@@ -1,4 +1,4 @@
-Algorithms to find the first occurrence of a string in ACSII text.
+Algorithms to find the first occurrence of a string in ASCII text.
 
 * **Knuth-Morris-Pratt**:
 
