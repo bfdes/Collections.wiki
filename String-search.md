@@ -13,7 +13,7 @@ Algorithms to find the first occurrence of a string in ASCII text.
 * **Rabin-Karp**
 
   Matches the target pattern in linear time by comparing successive hashes.\
-  This is the Los Angelese variant of the algorithm, which can be recast into the Monte-Carlo variant.
+  This is the Monte Carlo variant of the algorithm, which can be recast into the Las Vegas variant.
 
 
 
